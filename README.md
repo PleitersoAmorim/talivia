@@ -145,3 +145,32 @@ See [SECURITY.md](SECURITY.md) for vulnerability reporting and deployment guidan
 [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow.
 
 Talivia is licensed under the [MIT License](LICENSE).
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>talivia-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:talivia-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install talivia-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
